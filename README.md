@@ -6,9 +6,9 @@
 
 Building resilient, production-grade **Red Hat OpenShift**, **Kubernetes**, **KVM / Bare-Metal Virtualization**, and **CI/CD GitOps** platforms.
 
-[![GitHub](https://img.shields.io/badge/GitHub-chandu3377-181717?style=flat-square&logo=github)](https://github.com/chandu3377)
+[![GitHub](https://img.shields.io/badge/GitHub-chandunelapati-181717?style=flat-square&logo=github)](https://github.com/chandunelapati)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chandu_Nelapati-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/chandu-nelapati-000a81185/)
-[![OpenShift 5.0.4 Guide](https://img.shields.io/badge/Featured-OpenShift_5.0.4_UPI_Guide-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)](https://github.com/chandu3377/openshift-5-upi-kvm-deployment)
+[![OpenShift 5.0.4 Guide](https://img.shields.io/badge/Featured-OpenShift_5.0.4_UPI_Guide-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)](https://github.com/chandunelapati/openshift-5-upi-kvm-deployment)
 
 </div>
 
@@ -27,8 +27,8 @@ Building resilient, production-grade **Red Hat OpenShift**, **Kubernetes**, **KV
 
 | Repository | Highlights |
 |---|---|
-| **[`openshift-5-upi-kvm-deployment`](https://github.com/chandu3377/openshift-5-upi-kvm-deployment)** | Production **Red Hat OpenShift 5.0.4 (OVE)** UPI runbook & configs on KVM + bare-metal workers: CoreDNS, HAProxy/Keepalived HA VIP, Chrony + KVM PHC0 NTP, fast HTTP RHCOS auto-install scripts, and NetApp Trident ONTAP SAN/FCP integration. |
-| **[`ci-cd-ultimate`](https://github.com/chandu3377/ci-cd-ultimate)** | End-to-end CI/CD pipeline templates and automation workflows. |
+| **[`openshift-5-upi-kvm-deployment`](https://github.com/chandunelapati/openshift-5-upi-kvm-deployment)** | Production **Red Hat OpenShift 5.0.4 (OVE)** UPI runbook & configs on KVM + bare-metal workers: CoreDNS, HAProxy/Keepalived HA VIP, Chrony + KVM PHC0 NTP, fast HTTP RHCOS auto-install scripts, and NetApp Trident ONTAP SAN/FCP integration. |
+| **[`ci-cd-ultimate`](https://github.com/chandunelapati/ci-cd-ultimate)** | End-to-end CI/CD pipeline templates and automation workflows. |
 
 ---
 
