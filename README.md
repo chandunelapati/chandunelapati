@@ -1,12 +1,13 @@
 <div align="center">
 
-# Hi, I'm Chandu 👋
+# Hi, I'm Chandu Nelapati 👋
 
 ### Cloud, OpenShift & Platform Infrastructure Engineer
 
 Building resilient, production-grade **Red Hat OpenShift**, **Kubernetes**, **KVM / Bare-Metal Virtualization**, and **CI/CD GitOps** platforms.
 
 [![GitHub](https://img.shields.io/badge/GitHub-chandu3377-181717?style=flat-square&logo=github)](https://github.com/chandu3377)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chandu_Nelapati-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/chandu-nelapati-000a81185/)
 [![OpenShift 5.0.4 Guide](https://img.shields.io/badge/Featured-OpenShift_5.0.4_UPI_Guide-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)](https://github.com/chandu3377/openshift-5-upi-kvm-deployment)
 
 </div>
